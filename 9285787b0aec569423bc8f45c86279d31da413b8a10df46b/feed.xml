@@ -1,0 +1,408 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Audio Digest</title>
+    <link>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/</link>
+    <description>Audio episodes.</description>
+    <language>en-us</language>
+    <generator>pf.py</generator>
+    <atom:link href="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Audio Digest</itunes:author>
+    <itunes:summary>Audio episodes.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/cover.jpg" />
+    <image>
+      <url>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/cover.jpg</url>
+      <title>Audio Digest</title>
+      <link>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/</link>
+    </image>
+    <lastBuildDate>Fri, 04 Dec 2026 20:26:00 GMT</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 20:26:00 GMT</pubDate>
+    <item>
+      <title>AI Agents 01: Building effective agents</title>
+      <description>Engineering blog post (2024 (published Dec 19)) by Erik Schluntz, Barry Zhang (Anthropic). Source: https://www.anthropic.com/engineering/building-effective-agents</description>
+      <itunes:summary>Engineering blog post (2024 (published Dec 19)) by Erik Schluntz, Barry Zhang (Anthropic). Source: https://www.anthropic.com/engineering/building-effective-agents</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-01-building-effective-agents</guid>
+      <pubDate>Fri, 04 Dec 2026 20:26:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-01-building-effective-agents.mp3" length="1913616" type="audio/mpeg" />
+      <itunes:duration>00:05:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 02: AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation</title>
+      <description>Research paper (2023 (arXiv, Aug 16, 2023; v2 Oct 3, 2023)) by Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu, Li Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed Hassan Awadallah, Ryen W. White, Doug Burger, Chi Wang. Source: https://arxiv.org/abs/2308.08155</description>
+      <itunes:summary>Research paper (2023 (arXiv, Aug 16, 2023; v2 Oct 3, 2023)) by Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu, Li Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed Hassan Awadallah, Ryen W. White, Doug Burger, Chi Wang. Source: https://arxiv.org/abs/2308.08155</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-02-autogen-multi-agent-conversation</guid>
+      <pubDate>Fri, 04 Dec 2026 20:25:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-02-autogen-multi-agent-conversation.mp3" length="2062080" type="audio/mpeg" />
+      <itunes:duration>00:05:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 03: Orchestrating Agents: Routines and Handoffs</title>
+      <description>Cookbook tutorial (2024 (Oct 10)) by Ilan Bigio (OpenAI Cookbook). Source: https://cookbook.openai.com/examples/orchestrating_agents</description>
+      <itunes:summary>Cookbook tutorial (2024 (Oct 10)) by Ilan Bigio (OpenAI Cookbook). Source: https://cookbook.openai.com/examples/orchestrating_agents</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-03-openai-routines-and-handoffs</guid>
+      <pubDate>Fri, 04 Dec 2026 20:24:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-03-openai-routines-and-handoffs.mp3" length="1771200" type="audio/mpeg" />
+      <itunes:duration>00:04:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 04: Agents Companion</title>
+      <description>Google whitepaper (2025 (February)) by Antonio Gulli, Lavi Nigam, Julia Wiesinger, Vladimir Vuskovic, Irina Sigler, Ivan Nardini, Nicolas Stroppa, Sokratis Kartakis, Narek Saribekyan, Anant Nawalgaria, Alan Blount. Source: https://www.kaggle.com/whitepaper-agent-companion</description>
+      <itunes:summary>Google whitepaper (2025 (February)) by Antonio Gulli, Lavi Nigam, Julia Wiesinger, Vladimir Vuskovic, Irina Sigler, Ivan Nardini, Nicolas Stroppa, Sokratis Kartakis, Narek Saribekyan, Anant Nawalgaria, Alan Blount. Source: https://www.kaggle.com/whitepaper-agent-companion</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-04-google-agents-companion</guid>
+      <pubDate>Fri, 04 Dec 2026 20:23:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-04-google-agents-companion.mp3" length="1871712" type="audio/mpeg" />
+      <itunes:duration>00:05:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 05: AI Agents Course</title>
+      <description>Free course (living course (accessed Dec 2026)) by Course maintained by Ben Burtenshaw and Sergio Paniego; Joffrey Thomas and Thomas Simonini credited for writing and developing it (Hugging Face). Source: https://huggingface.co/learn/agents-course</description>
+      <itunes:summary>Free course (living course (accessed Dec 2026)) by Course maintained by Ben Burtenshaw and Sergio Paniego; Joffrey Thomas and Thomas Simonini credited for writing and developing it (Hugging Face). Source: https://huggingface.co/learn/agents-course</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-05-huggingface-ai-agents-course</guid>
+      <pubDate>Fri, 04 Dec 2026 20:22:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-05-huggingface-ai-agents-course.mp3" length="1797696" type="audio/mpeg" />
+      <itunes:duration>00:05:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 06: How we built our multi-agent research system</title>
+      <description>Engineering blog post (2025 (Jun 13)) by Jeremy Hadfield, Barry Zhang, Kenneth Lien, Florian Scholz, Jeremy Fox, Daniel Ford (Anthropic). Source: https://www.anthropic.com/engineering/multi-agent-research-system</description>
+      <itunes:summary>Engineering blog post (2025 (Jun 13)) by Jeremy Hadfield, Barry Zhang, Kenneth Lien, Florian Scholz, Jeremy Fox, Daniel Ford (Anthropic). Source: https://www.anthropic.com/engineering/multi-agent-research-system</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-06-anthropic-multi-agent-research-system</guid>
+      <pubDate>Fri, 04 Dec 2026 20:21:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-06-anthropic-multi-agent-research-system.mp3" length="1917216" type="audio/mpeg" />
+      <itunes:duration>00:05:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 07: Grok 4.20 Multi-Agent</title>
+      <description>Product docs (docs last updated Nov 30, 2026; feature marked beta) by xAI / SpaceXSI documentation (no named authors). Source: https://docs.x.ai/developers/model-capabilities/text/multi-agent</description>
+      <itunes:summary>Product docs (docs last updated Nov 30, 2026; feature marked beta) by xAI / SpaceXSI documentation (no named authors). Source: https://docs.x.ai/developers/model-capabilities/text/multi-agent</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-07-grok-multi-agent-docs</guid>
+      <pubDate>Fri, 04 Dec 2026 20:20:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-07-grok-multi-agent-docs.mp3" length="1923696" type="audio/mpeg" />
+      <itunes:duration>00:05:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 08: How and when to build multi-agent systems</title>
+      <description>Blog post (2025 (Jun 16)) by Harrison Chase (LangChain). Source: https://www.langchain.com/blog/how-and-when-to-build-multi-agent-systems</description>
+      <itunes:summary>Blog post (2025 (Jun 16)) by Harrison Chase (LangChain). Source: https://www.langchain.com/blog/how-and-when-to-build-multi-agent-systems</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-08-langchain-when-to-build-multi-agent</guid>
+      <pubDate>Fri, 04 Dec 2026 20:19:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-08-langchain-when-to-build-multi-agent.mp3" length="2027952" type="audio/mpeg" />
+      <itunes:duration>00:05:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 09: Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks</title>
+      <description>Research paper (2024 (arXiv, Nov 7)) by Adam Fourney, Gagan Bansal, Hussein Mozannar, Cheng Tan, Eduardo Salinas, Erkang (Eric) Zhu, Friederike Niedtner, Grace Proebsting, Griffin Bassman, Jack Gerrits, Jacob Alber, Peter Chang, Ricky Loynd, Robert West, Victor Dibia, Ahmed Awadallah, Ece Kamar, Rafah Hosn, Saleema Amershi. Source: https://arxiv.org/abs/2411.04468</description>
+      <itunes:summary>Research paper (2024 (arXiv, Nov 7)) by Adam Fourney, Gagan Bansal, Hussein Mozannar, Cheng Tan, Eduardo Salinas, Erkang (Eric) Zhu, Friederike Niedtner, Grace Proebsting, Griffin Bassman, Jack Gerrits, Jacob Alber, Peter Chang, Ricky Loynd, Robert West, Victor Dibia, Ahmed Awadallah, Ece Kamar, Rafah Hosn, Saleema Amershi. Source: https://arxiv.org/abs/2411.04468</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-09-magentic-one</guid>
+      <pubDate>Fri, 04 Dec 2026 20:18:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-09-magentic-one.mp3" length="2069424" type="audio/mpeg" />
+      <itunes:duration>00:05:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 10: Agents</title>
+      <description>Google whitepaper (2024 (September)) by Julia Wiesinger, Patrick Marlow, Vladimir Vuskovic (Google). Source: https://www.kaggle.com/whitepaper-agents</description>
+      <itunes:summary>Google whitepaper (2024 (September)) by Julia Wiesinger, Patrick Marlow, Vladimir Vuskovic (Google). Source: https://www.kaggle.com/whitepaper-agents</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-10-google-agents-whitepaper</guid>
+      <pubDate>Fri, 04 Dec 2026 20:17:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-10-google-agents-whitepaper.mp3" length="1971072" type="audio/mpeg" />
+      <itunes:duration>00:05:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 11: CS329A Self-Improving AI Agents</title>
+      <description>CS329A Self-Improving AI Agents</description>
+      <itunes:summary>CS329A Self-Improving AI Agents</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-11-stanford-cs329a-self-improving-agents</guid>
+      <pubDate>Fri, 04 Dec 2026 20:16:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-11-stanford-cs329a-self-improving-agents.mp3" length="2187072" type="audio/mpeg" />
+      <itunes:duration>00:06:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 12: A practical guide to building agents</title>
+      <description>Business / engineering guide (PDF) (2025 (PDF metadata: Apr 7, 2025)) by OpenAI (no named authors in the PDF). Source: https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf</description>
+      <itunes:summary>Business / engineering guide (PDF) (2025 (PDF metadata: Apr 7, 2025)) by OpenAI (no named authors in the PDF). Source: https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-12-openai-practical-guide-to-building-agents</guid>
+      <pubDate>Fri, 04 Dec 2026 20:15:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-12-openai-practical-guide-to-building-agents.mp3" length="2159568" type="audio/mpeg" />
+      <itunes:duration>00:06:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI Agents 13: Don't Build Multi-Agents</title>
+      <description>Blog post (counterpoint; the original thread said to read it last) (2025 (Jun 12)) by Walden Yan (Cognition). Source: https://cognition.ai/blog/dont-build-multi-agents</description>
+      <itunes:summary>Blog post (counterpoint; the original thread said to read it last) (2025 (Jun 12)) by Walden Yan (Cognition). Source: https://cognition.ai/blog/dont-build-multi-agents</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:ai-agents-13-cognition-dont-build-multi-agents</guid>
+      <pubDate>Fri, 04 Dec 2026 20:14:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/ai-agents-13-cognition-dont-build-multi-agents.mp3" length="2093184" type="audio/mpeg" />
+      <itunes:duration>00:05:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 00: Series intro and roadmap</title>
+      <description>Forward Deployed Engineer series. Covers: Post intro + grouping</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Post intro + grouping</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-00-series-intro</guid>
+      <pubDate>Fri, 04 Dec 2026 19:27:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-00-series-intro.mp3" length="1112256" type="audio/mpeg" />
+      <itunes:duration>00:03:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>0</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 01: AI Fluency for Builders (4D Framework)</title>
+      <description>Forward Deployed Engineer series. Covers: Track: AI Fluency for Builders</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: AI Fluency for Builders</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-01-ai-fluency-for-builders</guid>
+      <pubDate>Fri, 04 Dec 2026 19:26:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-01-ai-fluency-for-builders.mp3" length="2044080" type="audio/mpeg" />
+      <itunes:duration>00:05:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 02: Claude Platform &amp; Model Foundations (+ Choosing the right model)</title>
+      <description>Forward Deployed Engineer series. Covers: Track: Claude Platform &amp; Model Foundations; Choosing the right Claude model (path item 4)</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: Claude Platform &amp; Model Foundations; Choosing the right Claude model (path item 4)</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-02-platform-and-model-foundations</guid>
+      <pubDate>Fri, 04 Dec 2026 19:25:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-02-platform-and-model-foundations.mp3" length="2080656" type="audio/mpeg" />
+      <itunes:duration>00:05:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 03: Claude Platform 101: the agent loop and tool use</title>
+      <description>Forward Deployed Engineer series. Covers: Track: Claude Platform 101; Roadmap Step 6 (agents and tools)</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: Claude Platform 101; Roadmap Step 6 (agents and tools)</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-03-claude-platform-101-agent-loop</guid>
+      <pubDate>Fri, 04 Dec 2026 19:24:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-03-claude-platform-101-agent-loop.mp3" length="2166480" type="audio/mpeg" />
+      <itunes:duration>00:06:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 04: Claude Code 101</title>
+      <description>Forward Deployed Engineer series. Covers: Track: Claude Code 101; Roadmap Step 7 (harness engineering, coding agents)</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: Claude Code 101; Roadmap Step 7 (harness engineering, coding agents)</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-04-claude-code-101</guid>
+      <pubDate>Fri, 04 Dec 2026 19:23:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-04-claude-code-101.mp3" length="2030112" type="audio/mpeg" />
+      <itunes:duration>00:05:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 05: Claude Code in Action</title>
+      <description>Forward Deployed Engineer series. Covers: Track: Claude Code in Action; Roadmap Step 7 (loop engineering)</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: Claude Code in Action; Roadmap Step 7 (loop engineering)</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-05-claude-code-in-action</guid>
+      <pubDate>Fri, 04 Dec 2026 19:22:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-05-claude-code-in-action.mp3" length="1965312" type="audio/mpeg" />
+      <itunes:duration>00:05:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 06: Introduction to the Model Context Protocol</title>
+      <description>Forward Deployed Engineer series. Covers: Track: Introdução ao MCP</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: Introdução ao MCP</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-06-model-context-protocol</guid>
+      <pubDate>Fri, 04 Dec 2026 19:21:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-06-model-context-protocol.mp3" length="2084256" type="audio/mpeg" />
+      <itunes:duration>00:05:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 07: Introduction to Agent Skills</title>
+      <description>Forward Deployed Engineer series. Covers: Track: Introdução a Agent Skills</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: Introdução a Agent Skills</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-07-agent-skills</guid>
+      <pubDate>Fri, 04 Dec 2026 19:20:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-07-agent-skills.mp3" length="2085408" type="audio/mpeg" />
+      <itunes:duration>00:05:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 08: Delivery Methodology</title>
+      <description>Forward Deployed Engineer series. Covers: Track: Metodologia de entrega</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: Metodologia de entrega</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-08-delivery-methodology</guid>
+      <pubDate>Fri, 04 Dec 2026 19:19:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-08-delivery-methodology.mp3" length="2287296" type="audio/mpeg" />
+      <itunes:duration>00:06:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 09: Driving Enterprise Adoption of Claude</title>
+      <description>Forward Deployed Engineer series. Covers: Track: Adoção do Claude em empresas</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Track: Adoção do Claude em empresas</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-09-enterprise-adoption</guid>
+      <pubDate>Fri, 04 Dec 2026 19:18:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-09-enterprise-adoption.mp3" length="2327328" type="audio/mpeg" />
+      <itunes:duration>00:06:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 10: How LLMs Work (Roadmap Steps 0-2)</title>
+      <description>Forward Deployed Engineer series. Covers: Roadmap Steps 0, 1, 2</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Roadmap Steps 0, 1, 2</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-10-how-llms-work</guid>
+      <pubDate>Fri, 04 Dec 2026 19:17:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-10-how-llms-work.mp3" length="2424672" type="audio/mpeg" />
+      <itunes:duration>00:06:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 11: Choosing Models, Prompt &amp; Context Engineering (Roadmap Steps 3-4)</title>
+      <description>Forward Deployed Engineer series. Covers: Roadmap Steps 3, 4</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Roadmap Steps 3, 4</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-11-models-prompts-context</guid>
+      <pubDate>Fri, 04 Dec 2026 19:16:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-11-models-prompts-context.mp3" length="2253456" type="audio/mpeg" />
+      <itunes:duration>00:06:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 12: RAG on Customer Data (Roadmap Step 5)</title>
+      <description>Forward Deployed Engineer series. Covers: Roadmap Step 5</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Roadmap Step 5</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-12-rag-on-customer-data</guid>
+      <pubDate>Fri, 04 Dec 2026 19:15:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-12-rag-on-customer-data.mp3" length="2316672" type="audio/mpeg" />
+      <itunes:duration>00:06:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 13: Evaluation &amp; Observability (Roadmap Step 8)</title>
+      <description>Forward Deployed Engineer series. Covers: Roadmap Step 8</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Roadmap Step 8</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-13-evals-and-observability</guid>
+      <pubDate>Fri, 04 Dec 2026 19:14:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-13-evals-and-observability.mp3" length="2230416" type="audio/mpeg" />
+      <itunes:duration>00:06:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 14: Safety, Security &amp; Trust (Roadmap Step 9)</title>
+      <description>Forward Deployed Engineer series. Covers: Roadmap Step 9</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Roadmap Step 9</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-14-safety-security-trust</guid>
+      <pubDate>Fri, 04 Dec 2026 19:13:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-14-safety-security-trust.mp3" length="2281392" type="audio/mpeg" />
+      <itunes:duration>00:06:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 15: Latency, Cost &amp; Fine-Tuning (Roadmap Steps 10-11)</title>
+      <description>Forward Deployed Engineer series. Covers: Roadmap Steps 10, 11</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Roadmap Steps 10, 11</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-15-latency-cost-fine-tuning</guid>
+      <pubDate>Fri, 04 Dec 2026 19:12:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-15-latency-cost-fine-tuning.mp3" length="2392848" type="audio/mpeg" />
+      <itunes:duration>00:06:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 16: AI System Design &amp; the Voice Agent Case (Roadmap Steps 12-13)</title>
+      <description>Forward Deployed Engineer series. Covers: Roadmap Steps 12, 13</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Roadmap Steps 12, 13</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-16-system-design-voice-agent</guid>
+      <pubDate>Fri, 04 Dec 2026 19:11:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-16-system-design-voice-agent.mp3" length="2437632" type="audio/mpeg" />
+      <itunes:duration>00:06:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>FDE 17: FDE Interviews &amp; Your 90-Day Plan (Roadmap Step 14)</title>
+      <description>Forward Deployed Engineer series. Covers: Roadmap Step 14 + Frontier Academy</description>
+      <itunes:summary>Forward Deployed Engineer series. Covers: Roadmap Step 14 + Frontier Academy</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-17-fde-interviews-and-your-plan</guid>
+      <pubDate>Fri, 04 Dec 2026 19:10:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-17-fde-interviews-and-your-plan.mp3" length="2155680" type="audio/mpeg" />
+      <itunes:duration>00:05:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>How Inmates Spot a Weak Man in Seconds</title>
+      <description>Solo episode on a piece by a writer who goes by Day, with a check of the research it cites and how it applies at work.</description>
+      <itunes:summary>Solo episode on a piece by a writer who goes by Day, with a check of the research it cites and how it applies at work.</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:inmates-spot-weak-man</guid>
+      <pubDate>Fri, 04 Dec 2026 17:27:00 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/inmates-spot-weak-man.mp3" length="2191248" type="audio/mpeg" />
+      <itunes:duration>00:06:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
