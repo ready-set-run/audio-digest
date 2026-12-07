@@ -19,19 +19,8 @@
       <title>Audio Digest</title>
       <link>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 19:39:08 GMT</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 19:39:08 GMT</pubDate>
-    <item>
-      <title>Test tone</title>
-      <description>Short test tone.</description>
-      <itunes:summary>Short test tone.</itunes:summary>
-      <guid isPermaLink="false">grokbot-podcast:test-tone</guid>
-      <pubDate>Mon, 07 Dec 2026 19:39:08 GMT</pubDate>
-      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/test-tone.mp3" length="18524" type="audio/mpeg" />
-      <itunes:duration>00:00:03</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 20:26:00 GMT</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 20:26:00 GMT</pubDate>
     <item>
       <title>AI Agents 01: Building effective agents</title>
       <description>Engineering blog post (2024 (published Dec 19)) by Erik Schluntz, Barry Zhang (Anthropic). Source: https://www.anthropic.com/engineering/building-effective-agents</description>
