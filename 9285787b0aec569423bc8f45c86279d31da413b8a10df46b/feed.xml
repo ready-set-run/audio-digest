@@ -19,8 +19,20 @@
       <title>Audio Digest</title>
       <link>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 20:26:00 GMT</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 20:26:00 GMT</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:07:24 GMT</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 22:07:24 GMT</pubDate>
+    <item>
+      <title>Trusted Advisor 01: From architect to trusted advisor</title>
+      <description>The trust equation (credibility, reliability, intimacy, self-orientation) and how an enterprise architect moves from gatekeeper to trusted advisor.</description>
+      <itunes:summary>The trust equation (credibility, reliability, intimacy, self-orientation) and how an enterprise architect moves from gatekeeper to trusted advisor.</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:trusted-advisor-01-architect-to-trusted-advisor</guid>
+      <pubDate>Thu, 10 Dec 2026 22:07:24 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/trusted-advisor-01-architect-to-trusted-advisor.mp3" length="3789648" type="audio/mpeg" />
+      <itunes:duration>00:10:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Agents 01: Building effective agents</title>
       <description>Engineering blog post (2024 (published Dec 19)) by Erik Schluntz, Barry Zhang (Anthropic). Source: https://www.anthropic.com/engineering/building-effective-agents</description>
