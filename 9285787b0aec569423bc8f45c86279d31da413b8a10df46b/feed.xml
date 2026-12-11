@@ -19,8 +19,20 @@
       <title>Audio Digest</title>
       <link>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 00:42:58 GMT</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 00:42:58 GMT</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:44:22 GMT</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 00:44:22 GMT</pubDate>
+    <item>
+      <title>FDE Deep Dives 04: Testing Customers Can Trust</title>
+      <description>Building eval sets from customer cases, rubrics and graders, regression testing, and production monitoring that customers believe.</description>
+      <itunes:summary>Building eval sets from customer cases, rubrics and graders, regression testing, and production monitoring that customers believe.</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-deep-dives-04-testing-customers-can-trust</guid>
+      <pubDate>Fri, 11 Dec 2026 00:44:22 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-deep-dives-04-testing-customers-can-trust.mp3" length="2285712" type="audio/mpeg" />
+      <itunes:duration>00:06:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>FDE Deep Dives 03: Building Your First Production Agent</title>
       <description>From a one sentence job and a thin slice to tools, context, guardrails and traces for a first production agent.</description>
