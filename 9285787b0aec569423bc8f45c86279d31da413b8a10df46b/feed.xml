@@ -19,8 +19,20 @@
       <title>Audio Digest</title>
       <link>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 23:33:56 GMT</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 23:33:56 GMT</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:40:55 GMT</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 00:40:55 GMT</pubDate>
+    <item>
+      <title>FDE Deep Dives 01: A Week in the Life of an FDE</title>
+      <description>A composite timeline of a forward deployed engineer engagement, from pre-kickoff through pilot, production and handoff, with survival rules and a practice exercise.</description>
+      <itunes:summary>A composite timeline of a forward deployed engineer engagement, from pre-kickoff through pilot, production and handoff, with survival rules and a practice exercise.</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-deep-dives-01-week-in-the-life</guid>
+      <pubDate>Fri, 11 Dec 2026 00:40:55 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-deep-dives-01-week-in-the-life.mp3" length="3081888" type="audio/mpeg" />
+      <itunes:duration>00:08:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI-native role redesign: a 15-step playbook, checked by an architect</title>
       <description>A founder's 15-step method for redesigning one role at a time around AI: what holds up, which claims are unverified, and how it fits a regulated defense contractor.</description>
