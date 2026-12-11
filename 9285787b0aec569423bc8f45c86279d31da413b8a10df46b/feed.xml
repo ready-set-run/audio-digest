@@ -19,8 +19,20 @@
       <title>Audio Digest</title>
       <link>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 00:45:16 GMT</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 00:45:16 GMT</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:46:10 GMT</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 00:46:10 GMT</pubDate>
+    <item>
+      <title>FDE Deep Dives 06: The FDE Playbook</title>
+      <description>A nine phase playbook with goals, moves and artifacts, plus handoff, product feedback, and core principles from the deep-dive series.</description>
+      <itunes:summary>A nine phase playbook with goals, moves and artifacts, plus handoff, product feedback, and core principles from the deep-dive series.</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-deep-dives-06-the-fde-playbook</guid>
+      <pubDate>Fri, 11 Dec 2026 00:46:10 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-deep-dives-06-the-fde-playbook.mp3" length="2417184" type="audio/mpeg" />
+      <itunes:duration>00:06:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>FDE Deep Dives 05: Security Reviews in Regulated Settings</title>
       <description>Preparing for AI security reviews: data flows, permissions, prompt injection, least privilege, and a security packet reviewers can use.</description>
