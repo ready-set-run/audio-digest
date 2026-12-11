@@ -19,8 +19,20 @@
       <title>Audio Digest</title>
       <link>https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 00:44:22 GMT</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 00:44:22 GMT</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:45:16 GMT</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 00:45:16 GMT</pubDate>
+    <item>
+      <title>FDE Deep Dives 05: Security Reviews in Regulated Settings</title>
+      <description>Preparing for AI security reviews: data flows, permissions, prompt injection, least privilege, and a security packet reviewers can use.</description>
+      <itunes:summary>Preparing for AI security reviews: data flows, permissions, prompt injection, least privilege, and a security packet reviewers can use.</itunes:summary>
+      <guid isPermaLink="false">grokbot-podcast:fde-deep-dives-05-security-reviews-regulated</guid>
+      <pubDate>Fri, 11 Dec 2026 00:45:16 GMT</pubDate>
+      <enclosure url="https://ready-set-run.github.io/audio-digest/9285787b0aec569423bc8f45c86279d31da413b8a10df46b/ep/fde-deep-dives-05-security-reviews-regulated.mp3" length="2339280" type="audio/mpeg" />
+      <itunes:duration>00:06:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>FDE Deep Dives 04: Testing Customers Can Trust</title>
       <description>Building eval sets from customer cases, rubrics and graders, regression testing, and production monitoring that customers believe.</description>
